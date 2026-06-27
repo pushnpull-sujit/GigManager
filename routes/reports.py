@@ -1,5 +1,5 @@
 """
-GigLedger - Reports Route
+GigManager - Reports Route
 
 Provides yearly financial reports with monthly breakdowns,
 top clients, expense categories, and key insights.

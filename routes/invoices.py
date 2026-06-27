@@ -1,5 +1,5 @@
 """
-GigLedger - Invoices Blueprint
+GigManager - Invoices Blueprint
 """
 from datetime import datetime, timedelta
 from flask import Blueprint, render_template, redirect, url_for, request, flash, Response

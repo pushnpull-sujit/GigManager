@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💰 GigLedger
+# 💰 GigManager
 
 ### The All-in-One Finance Dashboard for Freelancers
 
@@ -12,12 +12,12 @@
 
 ---
 
-> **Stop juggling multiple apps.** GigLedger is a self-hosted finance dashboard built for freelancers, contractors, and gig workers who want a clear picture of income, expenses, invoices, projects, and quarterly tax obligations — all in one place, without the complexity of full accounting software.
+> **Stop juggling multiple apps.** GigManager is a self-hosted finance dashboard built for freelancers, contractors, and gig workers who want a clear picture of income, expenses, invoices, projects, and quarterly tax obligations — all in one place, without the complexity of full accounting software.
 <img width="3441" height="1356" alt="Screenshot from 2026-05-26 10-24-46" src="https://github.com/user-attachments/assets/61f00f01-0cfd-4b73-99b8-eb6bf62f83b9" />
 
 ---
 
-## ✨ Why GigLedger?
+## ✨ Why GigManager?
 
 Freelancers have unique financial challenges that personal finance apps don't solve and accounting software overcomplicates. GigLedger fills that gap with three core questions answered at a glance:
 
@@ -190,8 +190,8 @@ When you mark an invoice as paid, GigLedger automatically creates two transactio
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/gigledger.git
-cd gigledger
+git clone https://github.com/YOUR_USERNAME/gigmanager.git
+cd gigmanager
 
 # Create a virtual environment
 python -m venv venv
@@ -229,7 +229,7 @@ The demo account includes a complete freelancer workspace:
 ## 📁 Project Structure
 
 ```
-gigledger/
+gigmanager/
 ├── freelancecash/
 │   ├── app.py                  # Flask app factory, config, seed data, DB migrations
 │   ├── models.py               # SQLAlchemy models (8 models)
@@ -346,7 +346,7 @@ gigledger/
 
 ## 🎨 Themes & Dark Mode
 
-GigLedger ships with **5 color themes** and a full **dark mode** toggle:
+GigManager ships with **5 color themes** and a full **dark mode** toggle:
 
 | Theme | Accent Color | Vibe |
 |---|---|---|

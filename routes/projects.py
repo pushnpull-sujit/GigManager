@@ -1,5 +1,5 @@
 """
-GigLedger - Projects Blueprint
+GigManager - Projects Blueprint
 """
 from datetime import datetime
 from flask import Blueprint, render_template, redirect, url_for, request, flash
